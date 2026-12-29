@@ -1,0 +1,25 @@
+//Write a Java program to print even and odd numbers separately from 1 to N.
+package com.LogicalStatements;
+import java.util.Scanner;
+public class evenandoddnumbers {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter a number");
+		int n = sc.nextInt();
+		System.out.println("Even numbers");
+		for (int i = 1; i <= n; i++) {
+			if (i % 2 == 0) {
+				System.out.println("even numbers:" + i);
+			}
+		}
+		System.out.println("enter odd numbers");
+		for (int i = 1; i <= n; i++) {
+			if (i % 2 != 0) {
+				System.out.println("odd numbers:" + i);
+			}
+		}
+
+	}
+
+}
